@@ -1,6 +1,6 @@
 # KeepShot Privacy Policy
 
-HMDForge · Effective 12 December 2026
+HMDForge · Effective 13 December 2026
 
 ## Who runs KeepShot?
 
@@ -12,7 +12,7 @@ KeepShot works without an account. HMDForge does not run a cloud library, receiv
 
 KeepShot asks Android for image access to find screenshots, show previews and manage them over time. Full access allows it to read other images too. It checks media records such as names, paths, timestamps and dimensions to identify likely screenshots. On supported Android versions, choosing only selected photos limits discovery. Older devices use storage permissions to read images and, where needed, write changes.
 
-While Screenshot Monitor is on, a foreground service watches for newly saved images even when you’re using another app. It checks Android’s media library, without recording your screen. Monitoring and startup resume are initially enabled in settings and can run once setup and required permissions allow. Turn them off under Settings. Notifications report activity and actions. Optional display-over-other-apps access lets KeepShot show a temporary bubble and timer controls.
+While Screenshot Monitor is on, a foreground service watches for newly saved images even when you’re using another app. It checks Android’s media library, without recording your screen. On new installations, monitoring is off until you choose Enable monitor and grant full photo access. When enabled, monitoring resumes after a device restart by default, subject to Android restrictions. Turn off Start at Device Startup to prevent this. Previously saved choices can carry over after an update. Pause monitoring on Home or turn it off in Settings. Existing timers continue when monitoring is paused. Notifications report activity and actions. Optional display-over-other-apps access lets KeepShot show a temporary bubble and timer controls.
 
 KeepShot applies the retention rule you choose. Media management access can reduce confirmation prompts when removing or restoring images. Android may still ask you to approve a change. If approval is pending or a change fails, the original may remain visible. Check your gallery before assuming a file has been removed.
 
