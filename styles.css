@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#86fbde;--sky:#9be6ff;--line:#2a4558;--sub:#b5cada}
+body{margin:0;color:#eaf4ff;background:radial-gradient(ellipse 65rem 40rem at 92% -3rem,#163f54,transparent),#091522;font:1.07rem/1.68 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(92%,62rem);margin:auto}header,footer,nav,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:1rem}
+header,footer{justify-content:space-between;padding:1.45rem 0}header{border-bottom:1px solid var(--line)}
+nav{gap:.4rem 1.6rem;font-size:.96rem}a{color:var(--sky);text-underline-offset:.22em}a:hover,a[aria-current]{color:var(--mint)}a:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
+.brand{font-weight:700;font-size:1.35rem;letter-spacing:-.04em;text-decoration:none;color:white;gap:.65rem}
+main{padding:clamp(2.6rem,6vw,5rem) 0}h1,h2{line-height:1.13;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.45rem,6vw,4.6rem)}h2{font-size:1.55rem;margin-bottom:1rem}
+p{max-width:72ch;margin:.85rem 0 0}small{display:block;color:var(--mint);font-weight:650;letter-spacing:.12em;text-transform:uppercase;margin-bottom:1rem;font-size:.8rem}
+.intro{font-size:1.22rem;color:var(--sub);max-width:58ch;margin-top:1.3rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:3rem;margin-top:3rem}
+section{padding:2rem 0;border-top:1px solid var(--line);scroll-margin-top:1.2rem}
+aside{align-self:start;background:#11253a;border:1px solid var(--line);border-radius:1.2rem;padding:1.25rem;font-size:.95rem}
+aside a{display:block;margin:.7rem 0;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin:3rem 0}
+.cards a{background:linear-gradient(140deg,#163849,#102238);border-radius:1.3rem;border:1px solid var(--line);padding:1.5rem;text-decoration:none}
+.cards a:hover{border-color:var(--mint)}.cards p,footer{color:var(--sub)}footer{border-top:1px solid var(--line);font-size:.93rem}
+@media(max-width:52rem){.grid{grid-template-columns:1fr;gap:1.5rem;margin-top:2rem}aside{grid-row:1}nav{gap:1rem}header,footer{gap:.8rem}body{font-size:1rem}}
+@media print{body{background:white;color:black;font-size:11pt}a,.intro,small,footer,.brand{color:black}aside,nav,header img,footer a[href="#top"]{display:none}.grid{display:block}h2{break-after:avoid}main,section{padding:1rem 0}}
